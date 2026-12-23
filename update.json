@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/KANG77556/BrainOne-Updates/releases/download/brainone-v1.0.1/BrainOne-1.0.1.apk",
-  "sha256": "a093818744bf43aa420ed643e9bf6fe454ecb8bb8fe9b301d069557136e5156e",
-  "notes": "Brain One 1.0.1: 로컬 AI 응답 스트리밍, 추론 대기 시간 제한, 취소 및 로딩 상태 복구."
+  "versionCode": 26,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/KANG77556/BrainOne-Updates/releases/download/brainone-v1.0.2/BrainOne-1.0.2.apk",
+  "sha256": "b3c8821e7ca4c2af528e7dbc1aef671cd86c4173e0f6aedb98cc5b641f564731",
+  "notes": "Brain One 1.0.2: 온디바이스 AI 개인화 학습(자동 분류·개인 메모리 학습 및 설정 관리), AI 입력창 키보드/안전영역 레이아웃 개선, 내부 JSON 노출 차단."
 }
