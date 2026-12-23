@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/KANG77556/BrainOne-Updates/releases/download/brainone-v1.0.2/BrainOne-1.0.2.apk",
-  "sha256": "b3c8821e7ca4c2af528e7dbc1aef671cd86c4173e0f6aedb98cc5b641f564731",
-  "notes": "Brain One 1.0.2: 온디바이스 AI 개인화 학습(자동 분류·개인 메모리 학습 및 설정 관리), AI 입력창 키보드/안전영역 레이아웃 개선, 내부 JSON 노출 차단."
+  "versionCode": 27,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/KANG77556/BrainOne-Updates/releases/download/brainone-v1.0.3/BrainOne-1.0.3.apk",
+  "sha256": "e497ca94afdfd1ad16c89d24589cdb04ecceb8ee9a15b71825d6004041db8e9b",
+  "notes": "사진을 찍어 메모·할 일·일정으로 정리할 수 있습니다. 앱 안정성을 높이고 저장소 및 AI 관련 결함을 수정했습니다."
 }
