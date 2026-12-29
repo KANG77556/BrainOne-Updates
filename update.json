@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/KANG77556/BrainOne-Updates/releases/download/brainone-v1.0.4/BrainOne-1.0.4.apk",
-  "sha256": "dcb7c733e91391000aa8fbb376185105332c5065ff399cb26423299e8c91615b",
-  "notes": "사진에서 일정이 잘못 만들어지는 경우를 줄이고, 옆으로 돌아간 사진의 글자 순서를 바로잡았습니다. 업데이트 설치를 다시 시도할 때는 이미 받은 파일을 검증해 재사용합니다."
+  "versionCode": 29,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/KANG77556/BrainOne-Updates/releases/download/brainone-v1.0.5/BrainOne-1.0.5.apk",
+  "sha256": "3171ebcb130ecee2cbe42f357f9f984c1a3ee28bc6c321c832f1d1f9e3678aa0",
+  "notes": "다른 기기의 백업을 가져와도 기존 메모·할 일·일정이 지워지지 않도록 고쳤습니다. \"다음 주 화요일\", \"금요일까지\" 같은 날짜를 더 정확히 저장하고, 할 일·빠른 메모 위젯이 열리지 않던 문제를 해결했습니다. 화면을 돌려도 업데이트 내려받기가 이어지고, 가려지던 버튼과 메뉴도 바로잡았습니다."
 }
